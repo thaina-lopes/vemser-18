@@ -1,0 +1,25 @@
+Thainá Lopes de Oliveira - 26/10/2026
+
+
+Comandos executados:
+
+git clone https://github.com/docker/getting-started-todo-app
+(baixa os arquivos do projeto do GitHub para o computador)
+
+docker compose up --build --detach
+(constrói as imagens necessárias e inicia os serviços definidos no arquivo Compose em segundo plano)
+
+docker compose ps
+(mostra os serviços do Docker Compose e seus estados)
+
+docker build --tag thailopes/getting-started-todo-app .
+(constrói uma imagem Docker a partir dos arquivos da aplicação e do Dockerfile, usando meu usuário do Docker Hub no nome da imagem)
+
+docker run --detach --name todo --publish 8083:3000 thailopes/getting-started-todo-app
+(cria e executa um contêiner chamado todo em segundo plano, direcionando a porta 8083 do computador para a porta 3000 do contêiner)
+
+docker images
+(lista as imagens disponíveis no computador)
+
+docker push thailopes/getting-started-todo-app
+(envia a imagem local para meu repositório no Docker Hub)
