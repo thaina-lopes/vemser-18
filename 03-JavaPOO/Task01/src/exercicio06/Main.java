@@ -53,9 +53,9 @@ public class Main {
 
         } while (true);
             for (Ingresso ing : listaIngressos) {
-                System.out.println("Evento: " + ing.getNomeEvento());
-                System.out.println("Preço Base: R$ " + ing.getPrecoBase());
-                System.out.println("Preço Final: R$ " + ing.calcularPrecoFinal());
+                System.out.println("Evento:" + ing.getNomeEvento());
+                System.out.println("Preço Base: R$" + ing.getPrecoBase());
+                System.out.println("Preço Final: R$" + ing.calcularPrecoFinal());
             }
         scanner.close();
     }
