@@ -52,16 +52,11 @@ public class Main {
             }
 
         } while (true);
-
-        if (listaIngressos.isEmpty()) {
-            System.out.println("Nenhum ingresso cadastrado.");
-        } else {
             for (Ingresso ing : listaIngressos) {
                 System.out.println("Evento: " + ing.getNomeEvento());
                 System.out.println("Preço Base: R$ " + ing.getPrecoBase());
                 System.out.println("Preço Final: R$ " + ing.calcularPrecoFinal());
             }
-        }
         scanner.close();
     }
 }
