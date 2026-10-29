@@ -8,8 +8,8 @@ public class Main {
         Veiculo[] frota = new Veiculo[2];
 
         for (int i = 0; i < frota.length; i++) {
-            System.out.println("\n--- Cadastrando Veículo " + (i + 1) + " ---");
-            System.out.print("Digite o tipo (1 para Carro / 2 para Caminhão): ");
+            System.out.println("\n--- Cadastrar Veículo " + (i + 1) + " ---");
+            System.out.print("Digite 1 para Carro ou 2 para Caminhão: ");
             int tipo = entrada.nextInt();
             entrada.nextLine();
 
@@ -45,16 +45,11 @@ public class Main {
             }
         }
 
-        System.out.println();
-        System.out.println("*** RELATÓRIO ***");
-        System.out.println();
-
         for (int i = 0; i < frota.length; i++) {
             Veiculo v = frota[i];
-            System.out.println("\nVeículo: " + v.getMarca() + "-" + v.getModelo() + " (" + v.getAnoFabricacao() + ")");
+            System.out.println("\nVeículo: " + v.getMarca() + " - " + v.getModelo() + " (" + v.getAnoFabricacao() + ")");
             System.out.println("Preço Base: R$ " + v.getPrecoBase());
             System.out.println("Imposto Calculado: R$ " + v.calcularImposto());
-            System.out.println("------------------------------------------");
         }
 
         entrada.close();

@@ -20,7 +20,7 @@ public class Carro extends Veiculo {
 
     @Override
     public double calcularImposto() {
-        double imposto = getPrecoBase() * 0.04;
+        double imposto = getPrecoBase() * 0.05;
         if (temArCondicionado) {
             imposto += 200.0;
         }

@@ -4,11 +4,9 @@ public class Main {
     public static void main(String[] args) {
 
         Produto jogoFisico = new ProdutoFisico("The Legend of Zelda", 360.00, 0.350, 40.00);
-        Produto jogoDigital = new ProdutoDigital("Super Mario Bros (Digital)", 250.00, 15000.0, 0.001);
-        Produto jogoPromocional = new ProdutoPromocional("Mario Kart 8 (Promoção)", 250.00, 30.0);
+        Produto jogoDigital = new ProdutoDigital("Super Mario Bros", 250.00, 15000.0, 0.001);
+        Produto jogoPromocional = new ProdutoPromocional("Mario Kart 8", 250.00, 30.0);
 
-        System.out.println();
-        System.out.println("*** NERD STORE ***");
         System.out.println();
         System.out.println("Mídia Física:");
         System.out.println("Jogo: " + jogoFisico.getNome());
