@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Entre em contato com a Ampara Saúde ou solicite uma cotação de plano."
+    />
+    <link rel="icon" href="./favicon.ico" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Ampara Saúde | Contato</title>
+  </head>
+  <body>
+    <a href="#conteudo-principal" class="skip-link">
+      Pular para o conteúdo principal
+    </a>
+    <header class="header">
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="./index.html" aria-label="Ampara Saúde - Início">
+          <img
+            src="./img/logo-ampara.png"
+            alt=""
+            class="logo"
+            width="240"
+            height="96"
+          />
+        </a>
+        <ul class="nav-list">
+          <li><a href="./index.html">Início</a></li>
+          <li><a href="./planos.html">Planos</a></li>
+          <li><a href="./contato.html" aria-current="page">Contato</a></li>
+        </ul>
+      </nav>
+      <div
+        class="accessibility"
+        role="group"
+        aria-label="Controles de acessibilidade"
+      >
+        <button type="button" id="diminuir-fonte" aria-label="Diminuir fonte">
+          A-
+        </button>
+        <button type="button" id="aumentar-fonte" aria-label="Aumentar fonte">
+          A+
+        </button>
+      </div>
+    </header>
+    <main id="conteudo-principal" tabindex="-1">
+      <section class="contact-hero" aria-labelledby="titulo-principal">
+        <span class="tagline">Fale com a Ampara</span>
+
+        <h1 id="titulo-principal">Estamos aqui para ajudar.</h1>
+        <p>
+          Quer conhecer nossos planos ou precisa de atendimento? Envie sua
+          mensagem e nossa equipe poderá entrar em contato.
+        </p>
+      </section>
+      <section class="contact-section" aria-labelledby="titulo-formulario">
+        <div class="form-intro">
+          <h2 id="titulo-formulario">Como podemos ajudar?</h2>
+          <p>
+            Preencha os campos abaixo para solicitar uma cotação ou enviar sua
+            dúvida.
+          </p>
+        </div>
+        <form class="contact-form" action="#" method="post">
+          <fieldset>
+            <legend>Seus dados</legend>
+            <div class="form-group">
+              <label for="nome">Nome completo *</label>
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                autocomplete="name"
+                minlength="3"
+                placeholder="Digite seu nome completo"
+                required
+              />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">E-mail *</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  autocomplete="email"
+                  placeholder="seu@email.com"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="telefone">Telefone *</label>
+                <input
+                  type="tel"
+                  id="telefone"
+                  name="telefone"
+                  autocomplete="tel"
+                  inputmode="tel"
+                  minlength="10"
+                  maxlength="15"
+                  pattern="[0-9() +\-]{10,15}"
+                  placeholder="(00) 00000-0000"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="empresa">Nome da empresa</label>
+              <input
+                type="text"
+                id="empresa"
+                name="empresa"
+                autocomplete="organization"
+                placeholder="Preencha se a solicitação for empresarial"
+              />
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Sobre sua solicitação</legend>
+            <div class="form-group">
+              <label for="assunto">O que você procura? *</label>
+              <select id="assunto" name="assunto" required>
+                <option value="">Selecione uma opção</option>
+                <option value="cotacao">Solicitar cotação</option>
+                <option value="beneficiario">
+                  Atendimento ao beneficiário
+                </option>
+                <option value="duvida">Dúvidas sobre os planos</option>
+                <option value="outro">Outro assunto</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="modalidade">Modalidade de interesse</label>
+              <select id="modalidade" name="modalidade">
+                <option value="">Selecione uma opção</option>
+                <option value="individual">Individual</option>
+                <option value="familiar">Familiar</option>
+                <option value="empresarial">Empresarial</option>
+                <option value="nao-sei">Ainda não sei</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Mensagem *</label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                rows="5"
+                minlength="10"
+                aria-describedby="mensagem-ajuda"
+                placeholder="Conte um pouco sobre o que você precisa."
+                required
+              ></textarea>
+              <small id="mensagem-ajuda">
+                Escreva pelo menos 10 caracteres.
+              </small>
+            </div>
+          </fieldset>
+          <div class="form-consent">
+            <input
+              type="checkbox"
+              id="consentimento"
+              name="consentimento"
+              required
+            />
+            <label for="consentimento">
+              Autorizo o contato da Ampara Saúde para tratar desta solicitação e
+              declaro que li o aviso de privacidade. *
+            </label>
+          </div>
+          <p class="required-note">* Campos obrigatórios.</p>
+          <button type="submit" class="button">Enviar solicitação</button>
+        </form>
+      </section>
+    </main>
+    <footer class="footer">
+      <p><strong>Ampara Saúde</strong> — Cuidar é estar presente.</p>
+      <p>Atendimento e ouvidoria: consulte nossos canais de contato.</p>
+      <p>Em caso de emergência, procure um serviço de emergência.</p>
+      <p>© <span id="ano-atual"></span> Ampara Saúde.</p>
+    </footer>
+    <script src="./js/script.js" defer></script>
+  </body>
+</html>

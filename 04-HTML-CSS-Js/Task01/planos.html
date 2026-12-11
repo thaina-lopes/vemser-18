@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Conheça os planos individuais, familiares e empresariais da Ampara Saúde."
+    />
+    <link rel="icon" href="./favicon.ico" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Ampara Saúde | Planos e Coberturas</title>
+  </head>
+  <body>
+    <a href="#conteudo-principal" class="skip-link">
+      Pular para o conteúdo principal
+    </a>
+    <header class="header">
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="./index.html" aria-label="Ampara Saúde - Início">
+          <img
+            src="./img/logo-ampara.png"
+            alt=""
+            class="logo"
+            width="240"
+            height="96"
+          />
+        </a>
+        <ul class="nav-list">
+          <li><a href="./index.html">Início</a></li>
+          <li><a href="./planos.html" aria-current="page">Planos</a></li>
+          <li><a href="./contato.html">Contato</a></li>
+        </ul>
+      </nav>
+      <div
+        class="accessibility"
+        role="group"
+        aria-label="Controles de acessibilidade"
+      >
+        <button type="button" id="diminuir-fonte" aria-label="Diminuir fonte">
+          A-
+        </button>
+        <button type="button" id="aumentar-fonte" aria-label="Aumentar fonte">
+          A+
+        </button>
+      </div>
+    </header>
+    <main id="conteudo-principal" tabindex="-1">
+      <section class="plans-hero" aria-labelledby="titulo-principal">
+        <span class="tagline">Nossos planos</span>
+        <h1 id="titulo-principal">Cuidado para cada momento da vida.</h1>
+        <p>
+          Na Ampara Saúde, você encontra opções de planos pensadas para cuidar
+          de você, da sua família e da sua empresa.
+        </p>
+      </section>
+      <section class="section" aria-labelledby="titulo-modalidades">
+        <div class="section-heading">
+          <h2 id="titulo-modalidades">Escolha o plano ideal para você</h2>
+          <p>
+            Diferentes possibilidades, com o mesmo compromisso: cuidar da sua
+            saúde.
+          </p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <h3>Plano Individual</h3>
+            <p>
+              Cuidado e tranquilidade para quem deseja cuidar da própria saúde.
+            </p>
+            <a href="./contato.html">Tenho interesse →</a>
+          </article>
+          <article class="card">
+            <h3>Plano Familiar</h3>
+            <p>
+              Proteção e cuidado para você e as pessoas mais importantes da sua
+              vida.
+            </p>
+            <a href="./contato.html">Tenho interesse →</a>
+          </article>
+          <article class="card">
+            <h3>Plano Empresarial</h3>
+            <p>
+              Mais cuidado e bem-estar para os colaboradores da sua empresa.
+            </p>
+            <a href="./contato.html">Tenho interesse →</a>
+          </article>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="titulo-carencias">
+        <div class="section-heading">
+          <span class="tagline">Informações importantes</span>
+          <h2 id="titulo-carencias">Coberturas e prazos de carência</h2>
+          <p>
+            Entenda os períodos máximos de espera previstos para utilizar os
+            serviços do plano.
+          </p>
+        </div>
+        <div class="table-container">
+          <table class="coverage-table">
+            <caption>
+              Prazos máximos de carência por tipo de atendimento
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Tipo de cobertura</th>
+                <th scope="col">Prazo máximo de carência</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Urgências e emergências</th>
+                <td>24 horas</td>
+              </tr>
+              <tr>
+                <th scope="row">Demais coberturas</th>
+                <td>180 dias</td>
+              </tr>
+              <tr>
+                <th scope="row">Partos a termo</th>
+                <td>300 dias</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">
+          Os prazos apresentados são limites máximos previstos na legislação. O
+          contrato pode estabelecer períodos menores. A cobertura depende da
+          modalidade e da segmentação contratada. Consulte as condições do
+          plano.
+        </p>
+      </section>
+      <section class="contact-banner" aria-labelledby="titulo-ajuda">
+        <div>
+          <h2 id="titulo-ajuda">Ficou com alguma dúvida?</h2>
+          <p>
+            Nossa equipe está pronta para ajudar você a encontrar a melhor opção
+            de cuidado.
+          </p>
+        </div>
+        <a href="./contato.html" class="button button-light"> Fale conosco </a>
+      </section>
+    </main>
+    <footer class="footer">
+      <p><strong>Ampara Saúde</strong> — Cuidar é estar presente.</p>
+      <p>Atendimento e ouvidoria: consulte nossos canais de contato.</p>
+      <p>Em caso de emergência, procure um serviço de emergência.</p>
+      <p>© <span id="ano-atual"></span> Ampara Saúde.</p>
+    </footer>
+    <script src="./js/script.js" defer></script>
+  </body>
+</html>

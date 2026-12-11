@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Conheça a Ampara Saúde e encontre o plano ideal para você."
+    />
+    <link rel="icon" href="./favicon.ico" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Ampara Saúde | Cuidar é estar presente</title>
+  </head>
+  <body>
+    <a href="#conteudo-principal" class="skip-link">
+      Pular para o conteúdo principal
+    </a>
+    <header class="header">
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="./index.html" aria-label="Ampara Saúde - Início">
+          <img
+            src="./img/logo-ampara.png"
+            alt=""
+            class="logo"
+            width="180"
+            height="64"
+          />
+        </a>
+        <ul class="nav-list">
+          <li><a href="./index.html" aria-current="page">Início</a></li>
+          <li><a href="./planos.html">Planos</a></li>
+          <li><a href="./contato.html">Contato</a></li>
+        </ul>
+      </nav>
+      <div
+        class="accessibility"
+        role="group"
+        aria-label="Controles de acessibilidade"
+      >
+        <button type="button" id="diminuir-fonte" aria-label="Diminuir fonte">
+          A-
+        </button>
+        <button type="button" id="aumentar-fonte" aria-label="Aumentar fonte">
+          A+
+        </button>
+        <button type="button" id="filtro-imagem" aria-pressed="false">
+          Filtro de Imagem
+        </button>
+      </div>
+    </header>
+    <main id="conteudo-principal" tabindex="-1">
+      <section class="hero" aria-labelledby="titulo-principal">
+        <div class="hero-content">
+          <span class="tagline">Ampara Saúde</span>
+          <h1 id="titulo-principal">Cuidar é estar presente.</h1>
+          <p>
+            Saúde e tranquilidade para você e sua família. Conte com um cuidado
+            próximo em todas as fases da vida.
+          </p>
+          <a href="./planos.html" class="button"> Conheça nossos planos </a>
+        </div>
+        <figure>
+          <img
+            id="imagem-familia"
+            src="./img/banner-saude.png"
+            alt="Família reunida em um momento de cuidado e bem-estar."
+            width="600"
+            height="400"
+          />
+          <figcaption>Cuidado e bem-estar para você e sua família.</figcaption>
+        </figure>
+      </section>
+      <section class="quick-access" aria-labelledby="titulo-acesso">
+        <h2 id="titulo-acesso">Como podemos ajudar?</h2>
+        <div class="quick-links">
+          <a href="./planos.html"
+            >Conheça os planos <span aria-hidden="true">→</span></a
+          >
+          <a href="./contato.html"
+            >Solicite atendimento <span aria-hidden="true">→</span></a
+          >
+          <a href="./contato.html"
+            >Tire suas dúvidas <span aria-hidden="true">→</span></a
+          >
+        </div>
+      </section>
+      <section class="section" aria-labelledby="titulo-planos">
+        <div class="section-heading">
+          <span class="tagline">Nossos planos</span>
+          <h2 id="titulo-planos">Cuidado que acompanha você.</h2>
+          <p>Encontre uma opção que combina com seu momento de vida.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <h3>Individual</h3>
+            <p>Uma opção de cuidado pensada para você.</p>
+            <a href="./planos.html">Saiba mais →</a>
+          </article>
+          <article class="card">
+            <h3>Familiar</h3>
+            <p>Proteção e tranquilidade para quem você ama.</p>
+            <a href="./planos.html">Saiba mais →</a>
+          </article>
+          <article class="card">
+            <h3>Empresarial</h3>
+            <p>Cuidado e bem-estar para sua equipe.</p>
+            <a href="./planos.html">Saiba mais →</a>
+          </article>
+        </div>
+      </section>
+      <section class="contact-banner" aria-labelledby="titulo-contato">
+        <div>
+          <h2 id="titulo-contato">Estamos aqui para cuidar de você.</h2>
+          <p>Entre em contato e conheça melhor a Ampara Saúde.</p>
+        </div>
+        <a href="./contato.html" class="button button-light"> Fale conosco </a>
+      </section>
+    </main>
+    <footer class="footer">
+      <p><strong>Ampara Saúde</strong> — Cuidar é estar presente.</p>
+      <p>Atendimento e ouvidoria: consulte nossos canais de contato.</p>
+      <p>Em caso de emergência, procure um serviço de emergência.</p>
+      <p>© <span id="ano-atual"></span> Ampara Saúde.</p>
+    </footer>
+    <script src="./js/script.js" defer></script>
+  </body>
+</html>
