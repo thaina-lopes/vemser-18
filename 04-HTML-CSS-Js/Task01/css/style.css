@@ -549,3 +549,42 @@ body.alto-contraste textarea {
     transition-duration: 0.01ms !important;
   }
 }
+
+body.alto-contraste {
+  background-color: #000;
+  color: #fff;
+}
+
+body.alto-contraste header,
+body.alto-contraste main,
+body.alto-contraste footer,
+body.alto-contraste section,
+body.alto-contraste .card {
+  background-color: #000;
+  color: #fff;
+}
+
+body.alto-contraste a {
+  color: #ffff00;
+}
+
+body.alto-contraste button {
+  background-color: #ffff00;
+  color: #000;
+  border: 2px solid #fff;
+}
+
+body.alto-contraste input,
+body.alto-contraste select,
+body.alto-contraste textarea {
+  background-color: #000;
+  color: #fff;
+  border: 2px solid #fff;
+}
+
+figcaption {
+  font-size: 0.875rem;
+  color: var(--texto-secundario);
+  text-align: center;
+  margin-top: 8px;
+}
