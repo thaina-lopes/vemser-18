@@ -2,6 +2,7 @@ const aumentarFonte = document.getElementById("aumentar-fonte");
 const diminuirFonte = document.getElementById("diminuir-fonte");
 
 let tamanhoFontePercentual = 100;
+
 const MIN_TAMANHO_FONTE = 50;
 const MAX_TAMANHO_FONTE = 160;
 const PASSO_TAMANHO_FONTE = 10;

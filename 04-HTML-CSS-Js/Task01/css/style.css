@@ -12,6 +12,7 @@
 }
 
 body {
+  min-height: 100dvh;
   margin: 0;
   font-family: Arial, sans-serif;
   font-size: 1rem;
@@ -37,6 +38,8 @@ a {
 }
 
 button {
+  min-height: 44px;
+  min-width: 44px;
   font: inherit;
   cursor: pointer;
 }
@@ -100,7 +103,8 @@ button {
 }
 
 .accessibility button {
-  min-height: 40px;
+  min-height: 44px;
+  min-width: 44px;
   padding: 6px 12px;
   color: var(--azul);
   background: var(--branco);
@@ -133,7 +137,11 @@ main {
 }
 
 .button {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
   padding: 12px 22px;
   color: var(--branco);
   background: var(--azul);
@@ -193,6 +201,7 @@ main {
 .quick-links a {
   flex: 1;
   min-width: 180px;
+  min-height: 44px;
   padding: 16px;
   background: var(--branco);
   border-radius: 4px;
@@ -221,6 +230,9 @@ main {
 }
 
 .card a {
+  display: inline-block;
+  min-height: 44px;
+  padding: 8px 0;
   color: var(--verde);
   font-weight: 600;
   text-decoration: none;
@@ -234,12 +246,12 @@ main {
 
 .plans-hero h1,
 .contact-hero h1 {
-  font-size: 40px;
+  font-size: 2.5rem;
 }
 
 .plans-hero p,
 .contact-hero p {
-  font-size: 18px;
+  font-size: 1.125rem;
 }
 
 .table-container {
@@ -277,7 +289,7 @@ main {
 
 .table-note,
 .required-note {
-  font-size: 14px;
+  font-size: 0.875rem;
 }
 
 .contact-banner {
@@ -320,7 +332,7 @@ main {
 .contact-form legend {
   margin-bottom: 20px;
   color: var(--azul);
-  font-size: 20px;
+  font-size: 1.25rem;
   font-weight: 700;
 }
 
@@ -345,6 +357,7 @@ main {
 .form-group select,
 .form-group textarea {
   width: 100%;
+  min-height: 44px;
   padding: 12px;
   font: inherit;
   color: var(--texto);
@@ -367,6 +380,8 @@ main {
 .form-consent input {
   width: 18px;
   height: 18px;
+  min-width: 18px;
+  min-height: 18px;
   margin-top: 4px;
   accent-color: var(--azul);
 }
@@ -497,7 +512,7 @@ body.alto-contraste textarea {
   .hero h1,
   .plans-hero h1,
   .contact-hero h1 {
-    font-size: 32px;
+    font-size: 2rem;
   }
 
   .quick-links {
@@ -525,7 +540,12 @@ body.alto-contraste textarea {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
