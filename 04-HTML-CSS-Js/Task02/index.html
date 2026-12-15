@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Descubra receitas veganas e vegetarianas para transformar sua alimentação, um prato de cada vez."
+    />
+    <title>Verde no Prato — Receitas Veganas e Vegetarianas</title>
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Material Symbols -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+      rel="stylesheet"
+    />
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- JavaScript -->
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <a href="#conteudo-principal" class="skip-link">
+      Pular para o conteúdo principal
+    </a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#inicio" class="brand-link">
+          <span class="brand-icon-wrap" aria-hidden="true">
+            <span class="material-symbols-outlined icon-filled">eco</span>
+          </span>
+          <span class="brand-name">Verde no Prato</span>
+        </a>
+        <nav aria-label="Navegação principal" class="desktop-nav">
+          <a href="#inicio" class="nav-link">Início</a>
+          <a href="#receitas" class="nav-link">Receitas</a>
+          <a href="#sobre" class="nav-link">Sobre</a>
+        </nav>
+        <button
+          id="btn-menu-mobile"
+          type="button"
+          class="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="menu-mobile"
+          aria-label="Abrir menu de navegação"
+        >
+          <span
+            id="icon-menu-mobile"
+            class="material-symbols-outlined"
+            aria-hidden="true"
+            >menu</span
+          >
+        </button>
+      </div>
+      <nav
+        id="menu-mobile"
+        aria-label="Navegação móvel"
+        class="mobile-nav"
+        hidden
+      >
+        <ul class="mobile-nav-list">
+          <li><a href="#inicio" class="mobile-nav-link">Início</a></li>
+          <li><a href="#receitas" class="mobile-nav-link">Receitas</a></li>
+          <li><a href="#sobre" class="mobile-nav-link">Sobre</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="conteudo-principal" class="site-main">
+      <!-- Seção inicial -->
+      <section id="inicio" class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="eyebrow-pill">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >spa</span
+              >
+              <span>Culinária natural e consciente</span>
+            </div>
+            <h1 class="hero-title">
+              Comer bem pode ser mais simples e delicioso.
+            </h1>
+            <p class="hero-subtitle">
+              Descubra receitas veganas e vegetarianas para transformar sua
+              alimentação, um prato de cada vez.
+            </p>
+            <div class="hero-actions">
+              <a href="#receitas" class="btn btn-primary hero-cta">
+                <span>Explorar receitas</span>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >arrow_downward</span
+                >
+              </a>
+            </div>
+          </div>
+          <figure class="hero-figure">
+            <img
+              src="img/hero-pratos.webp"
+              alt="Mesa com pratos de saladas, vegetais, pães e preparações naturais"
+              class="hero-image"
+            />
+          </figure>
+        </div>
+      </section>
+      <!-- Seção de receitas -->
+      <section id="receitas" class="recipes-section">
+        <div class="container recipes-container">
+          <header class="section-header">
+            <h2 class="section-title">Encontre sua próxima receita favorita</h2>
+            <p class="section-subtitle">
+              Ideias deliciosas para todos os momentos.
+            </p>
+          </header>
+          <div class="controls-panel">
+            <div class="controls-top">
+              <label for="campo-pesquisa" class="field-label">
+                <span class="field-label-text">Pesquisar receitas</span>
+                <div class="search-input-wrap">
+                  <span
+                    class="material-symbols-outlined search-icon"
+                    aria-hidden="true"
+                    >search</span
+                  >
+                  <input
+                    id="campo-pesquisa"
+                    type="search"
+                    class="field-input field-input-search"
+                    placeholder="Busque por nome, origem ou ingrediente..."
+                  />
+                </div>
+              </label>
+              <label for="seletor-ordenacao" class="field-label">
+                <span class="field-label-text">Ordenar por</span>
+                <select id="seletor-ordenacao" class="field-select">
+                  <option value="relevancia">Relevância</option>
+                  <option value="nome">Nome (A–Z)</option>
+                  <option value="origem">Origem (A–Z)</option>
+                </select>
+              </label>
+              <div class="recipes-counter-wrap">
+                <p
+                  id="contador-receitas"
+                  class="recipes-counter"
+                  aria-live="polite"
+                >
+                  Carregando receitas...
+                </p>
+              </div>
+            </div>
+            <div
+              class="filter-group"
+              role="group"
+              aria-label="Filtrar por preferência alimentar"
+            >
+              <button
+                type="button"
+                class="filter-btn is-active"
+                data-filter="todas"
+                aria-pressed="true"
+              >
+                <span>Todas</span>
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                data-filter="vegan"
+                aria-pressed="false"
+              >
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >eco</span
+                >
+                <span>Veganas</span>
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                data-filter="vegetarian"
+                aria-pressed="false"
+              >
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >psychiatry</span
+                >
+                <span>Vegetarianas</span>
+              </button>
+            </div>
+          </div>
+          <!-- Estado de carregamento -->
+          <div
+            id="estado-carregamento"
+            class="state-box"
+            role="status"
+            aria-live="polite"
+          >
+            <span
+              class="material-symbols-outlined state-icon icon-spin"
+              aria-hidden="true"
+              >progress_activity</span
+            >
+            <p class="state-message">
+              Buscando receitas frescas na cozinha da TheMealDB...
+            </p>
+          </div>
+          <!-- Estado de erro -->
+          <div
+            id="estado-erro"
+            class="state-box state-box-error"
+            role="alert"
+            hidden
+          >
+            <span
+              class="material-symbols-outlined state-icon state-icon-error"
+              aria-hidden="true"
+              >error_outline</span
+            >
+            <p id="mensagem-erro" class="state-message">
+              Não foi possível carregar as receitas no momento.
+            </p>
+            <button
+              id="btn-tentar-novamente"
+              type="button"
+              class="btn btn-primary"
+            >
+              Tentar novamente
+            </button>
+          </div>
+          <!-- Estado sem resultados -->
+          <div id="estado-vazio" class="state-box" hidden>
+            <span
+              class="material-symbols-outlined state-icon state-icon-muted"
+              aria-hidden="true"
+              >search_off</span
+            >
+            <p class="state-message">
+              Nenhuma receita encontrada com os filtros atuais. Tente buscar
+              outro ingrediente ou limpar a pesquisa.
+            </p>
+            <button
+              id="btn-limpar-filtros"
+              type="button"
+              class="btn btn-secondary"
+            >
+              Limpar filtros
+            </button>
+          </div>
+          <!-- Receitas renderizadas pelo JavaScript -->
+          <div id="grid-receitas" class="recipes-grid"></div>
+          <!-- Carregar mais receitas -->
+          <div id="container-carregar-mais" class="load-more-wrap" hidden>
+            <button
+              id="btn-carregar-mais"
+              type="button"
+              class="btn btn-secondary load-more-btn"
+            >
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >add</span
+              >
+              <span>Carregar mais receitas</span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- Sobre o projeto -->
+      <section id="sobre" class="about-section">
+        <div class="container about-grid">
+          <div class="about-media">
+            <figure class="about-figure">
+              <img
+                src="img/sobre-feira.webp"
+                alt="Feira de produtores locais com frutas, verduras e legumes frescos"
+                class="about-image"
+              />
+            </figure>
+          </div>
+          <div class="about-content">
+            <div class="eyebrow-pill eyebrow-pill-light">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >compost</span
+              >
+              <span>Sobre o projeto</span>
+            </div>
+            <h2 class="section-title">Pequenas escolhas fazem a diferença.</h2>
+            <p class="about-text">
+              O Verde no Prato nasceu para mostrar que uma alimentação mais
+              consciente pode ser simples, acessível e cheia de sabor. Aqui você
+              encontra inspirações para descobrir novos ingredientes e
+              experimentar receitas veganas e vegetarianas.
+            </p>
+            <div class="about-highlights">
+              <article class="highlight-card">
+                <span
+                  class="material-symbols-outlined highlight-icon"
+                  aria-hidden="true"
+                  >eco</span
+                >
+                <div>
+                  <h3 class="highlight-title">Mais natureza</h3>
+                  <p class="highlight-desc">
+                    Receitas focadas em vegetais, grãos e ingredientes reais.
+                  </p>
+                </div>
+              </article>
+              <article class="highlight-card">
+                <span
+                  class="material-symbols-outlined highlight-icon"
+                  aria-hidden="true"
+                  >schedule</span
+                >
+                <div>
+                  <h3 class="highlight-title">Mais praticidade</h3>
+                  <p class="highlight-desc">
+                    Filtre por dieta, confira ingredientes e compartilhe no
+                    WhatsApp.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Rodapé -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="material-symbols-outlined icon-filled" aria-hidden="true"
+            >eco</span
+          >
+          <span class="footer-brand-name">Verde no Prato</span>
+        </div>
+        <nav aria-label="Links do rodapé" class="footer-nav">
+          <a href="#inicio" class="footer-nav-link">Início</a>
+          <a href="#receitas" class="footer-nav-link">Receitas</a>
+          <a href="#sobre" class="footer-nav-link">Sobre</a>
+        </nav>
+        <p class="footer-credit">
+          Receitas fornecidas por
+          <a
+            href="https://www.themealdb.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-credit-link"
+            >TheMealDB</a
+          >.
+        </p>
+      </div>
+    </footer>
+    <!-- Widget de acessibilidade -->
+    <div id="acessibilidade-widget" class="a11y-widget">
+      <section
+        id="painel-acessibilidade"
+        class="a11y-panel"
+        role="region"
+        aria-labelledby="titulo-acessibilidade"
+        hidden
+      >
+        <header class="a11y-panel-header">
+          <div class="a11y-panel-title-wrap">
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >accessibility_new</span
+            >
+            <h2 id="titulo-acessibilidade" class="a11y-panel-title">
+              Acessibilidade
+            </h2>
+          </div>
+          <button
+            id="btn-fechar-acessibilidade"
+            type="button"
+            class="a11y-close-btn"
+            aria-label="Fechar painel de acessibilidade"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >close</span
+            >
+          </button>
+        </header>
+        <div class="a11y-control-group">
+          <span class="a11y-control-label">Contraste visual</span>
+          <button
+            id="btn-high-contrast"
+            type="button"
+            class="btn btn-secondary a11y-contrast-btn"
+            aria-pressed="false"
+            aria-label="Ativar modo de alto contraste"
+          >
+            <span class="a11y-contrast-btn-inner">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >contrast</span
+              >
+              <span>Alto contraste</span>
+            </span>
+            <span id="status-high-contrast" class="a11y-status-text">
+              Desativado
+            </span>
+          </button>
+        </div>
+        <div class="a11y-control-group">
+          <div class="a11y-control-row">
+            <span class="a11y-control-label">Tamanho da fonte</span>
+            <span
+              id="font-scale-status"
+              class="a11y-scale-value"
+              aria-live="polite"
+              >100%</span
+            >
+          </div>
+          <div
+            class="a11y-font-grid"
+            role="group"
+            aria-label="Ajustar tamanho da fonte"
+          >
+            <button
+              id="btn-font-decrease"
+              type="button"
+              class="btn btn-secondary a11y-font-btn"
+              aria-label="Diminuir tamanho da fonte"
+            >
+              A−
+            </button>
+            <button
+              id="btn-font-reset"
+              type="button"
+              class="btn btn-secondary a11y-font-btn"
+              aria-label="Restaurar tamanho original da fonte"
+            >
+              Restaurar
+            </button>
+            <button
+              id="btn-font-increase"
+              type="button"
+              class="btn btn-secondary a11y-font-btn"
+              aria-label="Aumentar tamanho da fonte"
+            >
+              A+
+            </button>
+          </div>
+        </div>
+      </section>
+      <button
+        id="btn-acessibilidade-fab"
+        type="button"
+        class="a11y-fab"
+        aria-label="Abrir opções de acessibilidade"
+        aria-expanded="false"
+        aria-controls="painel-acessibilidade"
+      >
+        <span class="material-symbols-outlined" aria-hidden="true"
+          >accessibility_new</span
+        >
+      </button>
+    </div>
+    <!-- Modal de detalhes da receita -->
+    <dialog
+      id="modal-receita"
+      class="recipe-modal"
+      aria-labelledby="modal-titulo"
+      aria-describedby="modal-descricao"
+    >
+      <div class="modal-header">
+        <div class="modal-header-meta">
+          <span id="modal-badge-dieta" class="modal-badge"></span>
+          <span id="modal-categoria-origem" class="modal-origin"></span>
+        </div>
+        <button
+          id="btn-fechar-modal"
+          type="button"
+          class="btn-icon"
+          aria-label="Fechar detalhes da receita"
+        >
+          <span class="material-symbols-outlined" aria-hidden="true"
+            >close</span
+          >
+        </button>
+      </div>
+      <div class="modal-body">
+        <figure id="modal-imagem-wrapper" class="modal-figure">
+          <img id="modal-imagem" src alt class="modal-image" />
+        </figure>
+        <div class="modal-title-group">
+          <h2 id="modal-titulo" class="modal-title"></h2>
+          <p id="modal-descricao" class="modal-desc"></p>
+        </div>
+        <div class="modal-actions">
+          <a
+            id="btn-whatsapp-modal"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >share</span
+            >
+            <span>Compartilhar no WhatsApp</span>
+          </a>
+          <a
+            id="link-receita-original"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-link"
+          >
+            <span>Ver receita na TheMealDB</span>
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >open_in_new</span
+            >
+          </a>
+        </div>
+        <section
+          aria-labelledby="titulo-ingredientes"
+          class="modal-section-card"
+        >
+          <h3 id="titulo-ingredientes" class="modal-section-title">
+            Ingredientes e quantidades
+          </h3>
+          <ul id="modal-ingredientes" class="ingredients-list"></ul>
+        </section>
+        <section aria-labelledby="titulo-preparo" class="modal-section-card">
+          <h3 id="titulo-preparo" class="modal-section-title">
+            Modo de preparo
+          </h3>
+          <div id="modal-instrucoes" class="instructions-list"></div>
+        </section>
+      </div>
+    </dialog>
+  </body>
+</html>
