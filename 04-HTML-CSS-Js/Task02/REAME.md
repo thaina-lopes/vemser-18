@@ -1,33 +1,100 @@
-# Verde no Prato
+# 🌿 Verde no Prato
 
-Landing page de receitas veganas e vegetarianas, organizada a partir da exportação do Google Stitch.
+O **Verde no Prato** é uma landing page interativa que reúne receitas veganas e vegetarianas, incentivando uma alimentação mais consciente, prática e acessível.
 
-## Estrutura
+O projeto foi desenvolvido com HTML5, CSS3 e JavaScript Vanilla, consumindo APIs externas para buscar receitas.
+
+## ✨ Funcionalidades
+
+- **Busca de receitas:** pesquisa por nome ou ingrediente.
+- **Filtros por dieta:** classificação de receitas veganas e vegetarianas.
+- **Ordenação:** organização das receitas conforme os critérios disponíveis.
+- **Detalhes da receita:** visualização de ingredientes e informações.
+- **Tradução:** tradução de informações das receitas utilizando a API MyMemory.
+- **Compartilhamento:** possibilidade de compartilhar receitas pelo WhatsApp.
+- **Acessibilidade:** painel com opções de ajuste do tamanho da fonte e alto contraste.
+- **Layout responsivo:** adaptação para diferentes tamanhos de tela.
+
+## 🛠️ Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- JavaScript (Vanilla)
+- TheMealDB API
+- MyMemory Translation API
+- LocalStorage
+- Git e GitHub
+
+## 🔌 APIs utilizadas
+
+**TheMealDB**
+
+API responsável por fornecer os dados das receitas, como nomes, imagens, ingredientes e instruções.
+
+Documentação: https://www.themealdb.com/api.php
+
+**MyMemory**
+
+API utilizada para realizar a tradução de informações das receitas.
+
+Documentação: https://mymemory.translated.net/doc/spec.php
+
+## 📁 Estrutura do projeto
 
 ```text
-verde-no-prato/
+Verde-no-Prato/
+│
 ├── index.html
+│
 ├── css/
 │   └── style.css
+│
 ├── js/
 │   └── app.js
-└── assets/
-    └── images/
+│
+└── img/
+    ├── hero-pratos.webp
+    └── sobre-feira.webp
 ```
 
-## Como executar
+## 🚀 Como executar o projeto
 
-Abra `index.html` no navegador ou utilize a extensão Live Server do VS Code.
+1. Clone este repositório:
 
-A página utiliza:
+```bash
+git clone URL_DO_REPOSITORIO
+```
 
-- Tailwind CSS via CDN para as classes utilitárias e configuração visual;
-- TheMealDB para listar receitas vegetarianas e carregar detalhes;
-- MyMemory API para tradução sob demanda;
-- Google Fonts e Material Symbols para tipografia e ícones.
+2. Acesse a pasta do projeto:
 
-## Observações
+```bash
+cd Verde-no-Prato
+```
 
-- A API TheMealDB fornece a categoria Vegetarian. A classificação como vegana é feita pelo código a partir dos ingredientes retornados; a análise automática por palavras não garante identificar todos os derivados animais ou ingredientes ambíguos.
-- O CSS legado enviado separadamente tinha seletores de outro layout (por exemplo, `.card-pet` e `.cep-wrapper`) e não foi incorporado, pois não corresponde à estrutura atual do Verde no Prato.
-- As imagens de destaque continuam apontando para URLs externas exportadas pelo Stitch. Se essas URLs deixarem de funcionar, substitua-as por arquivos locais em `assets/images/`.
+3. Abra o arquivo `index.html` no navegador ou utilize a extensão **Live Server** no Visual Studio Code.
+
+Não é necessário instalar dependências para executar a versão atual.
+
+## ♿ Acessibilidade
+
+O projeto conta com recursos voltados à acessibilidade, incluindo:
+
+- Ajuste do tamanho da fonte.
+- Opção de alto contraste.
+- Identificação de elementos com atributos ARIA.
+- Navegação adaptada para dispositivos móveis.
+- Respeito à preferência de redução de movimento (`prefers-reduced-motion`).
+
+## ⚠️ Observações
+
+A classificação de receitas veganas é realizada por meio da análise automática dos ingredientes. Portanto, pode haver limitações na identificação de determinados ingredientes e não deve ser considerada uma garantia de que uma receita seja vegana.
+
+O funcionamento da busca e da tradução depende da disponibilidade das APIs externas.
+
+## 👩‍💻 Desenvolvimento
+
+Projeto desenvolvido como parte do módulo de **Fundamentos Web — HTML5, CSS3 e JavaScript Vanilla**.
+
+---
+
+**Verde no Prato** — Pequenas escolhas fazem a diferença. 🌱
