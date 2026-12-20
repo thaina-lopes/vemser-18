@@ -2,27 +2,29 @@ interface SectionTitleProps {
   eyebrow?: string;
   title: string;
   description?: string;
+  className?: string;
 }
 
 export default function SectionTitle({
   eyebrow,
   title,
   description,
+  className = "",
 }: SectionTitleProps) {
   return (
-    <div className="max-w-3xl">
+    <div className={`max-w-3xl ${className}`}>
       {eyebrow && (
-        <span className="mb-3 block text-sm font-semibold uppercase tracking-widest text-[#E7653B]">
+        <span className="mb-4 block font-mono text-[10px] uppercase tracking-[0.18em] text-accent">
           {eyebrow}
         </span>
       )}
 
-      <h2 className="text-3xl font-bold tracking-tight text-[#20252B] sm:text-4xl">
+      <h2 className="font-display text-3xl leading-tight text-foreground sm:text-4xl">
         {title}
       </h2>
 
       {description && (
-        <p className="mt-4 text-base leading-7 text-[#20252B]/70">
+        <p className="mt-4 max-w-2xl font-body text-sm leading-7 text-foreground/70 sm:text-base">
           {description}
         </p>
       )}

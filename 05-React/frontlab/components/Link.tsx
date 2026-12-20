@@ -1,19 +1,11 @@
 import NextLink from "next/link";
-import type { ReactNode } from "react";
+import type { ComponentProps } from "react";
 
-interface LinkProps {
-  href: string;
-  children: ReactNode;
-  className?: string;
-}
+type LinkProps = ComponentProps<typeof NextLink>;
 
-export default function Link({
-  href,
-  children,
-  className = "",
-}: LinkProps) {
+export default function Link({ children, ...props }: LinkProps) {
   return (
-    <NextLink href={href} className={className}>
+    <NextLink {...props}>
       {children}
     </NextLink>
   );

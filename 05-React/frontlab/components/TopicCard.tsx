@@ -16,26 +16,28 @@ export default function TopicCard({
   category,
 }: TopicCardProps) {
   return (
-    <article className="flex flex-col border-t-2 border-[#20252B] py-6">
-      <span className="text-sm font-mono text-[#E7653B]">
-        {number}
-      </span>
+    <article className="group border-t border-foreground/20 py-6 transition-colors hover:border-accent">
+      <div className="flex items-center justify-between">
+        <span className="font-mono text-[10px] text-accent">
+          {number}
+        </span>
 
-      <span className="mt-4 text-xs font-semibold uppercase tracking-widest text-[#82918A]">
-        {category}
-      </span>
+        <span className="font-mono text-[10px] uppercase tracking-wider text-muted-green">
+          {category}
+        </span>
+      </div>
 
-      <h3 className="mt-3 text-2xl font-bold text-[#20252B]">
+      <h3 className="mt-8 font-display text-2xl text-foreground">
         {title}
       </h3>
 
-      <p className="mt-3 flex-1 text-base leading-7 text-[#20252B]/70">
+      <p className="mt-3 min-h-14 text-sm leading-6 text-foreground/70">
         {description}
       </p>
 
       <Link
         href={href}
-        className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#E7653B] transition-transform hover:translate-x-1"
+        className="mt-6 inline-flex items-center gap-3 text-sm font-medium text-accent transition-all group-hover:gap-5"
       >
         Explorar conteúdo
         <span aria-hidden="true">→</span>
