@@ -23,19 +23,19 @@ export default function Header() {
         className="relative mx-auto flex max-w-7xl items-center justify-between px-6 py-4"
       >
         <Link
-            href="/"
-            className="flex items-center gap-2 font-display text-2xl text-foreground"
-            >
-            <Image
-                src="/logo.webp"
-                alt=""
-                width={40}
-                height={40}
-                priority
-            />
-            <span>
-                Front<span className="text-accent">Lab.</span>
-            </span>
+          href="/"
+          className="flex items-center gap-2 font-display text-2xl text-foreground"
+        >
+          <Image
+            src="/logo.webp"
+            alt=""
+            width={40}
+            height={40}
+            priority
+          />
+          <span>
+            Front<span className="text-accent">Lab.</span>
+          </span>
         </Link>
         <button
           type="button"
@@ -88,7 +88,6 @@ export default function Header() {
         >
           {navigation.map((item) => {
             const active = pathname === item.href;
-
             return (
               <li key={item.href}>
                 <Link
